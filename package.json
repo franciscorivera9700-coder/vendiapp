@@ -1,0 +1,12 @@
+{
+  "name": "vendiapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VendiAPP: ventas, inventario, clientes y precios para tiendas, con Supabase. Proyecto para Supabase Builder Day.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && npx --yes serve dist"
+  }
+}
